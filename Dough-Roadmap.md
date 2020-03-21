@@ -14,3 +14,6 @@ As a User, I want to be able to categorize all of my transactions so that I can 
 
 ## Reports
 As a User, I want to be able to generate spending reports that show me where I am spending most of my money. I also want to be able to filter the reports by dates and accounts so that I can drill-down on my expenses.
+
+## Dashboard
+As a User, I want to be able to see an overview of my personal finances when I log into the Dough app, so that I can view all my account balances and view my most recent expenses.
